@@ -1,0 +1,2 @@
+# What is a Lazy Susan?
+It's basically a large turntable that you put in the middle of your table. When you're having a meal that requires the passing around of food, (e.g. rice paper rolls,) you can put the food on the lazy Susan. This makes it much easier to give each person food, because they can spin the lazy Susan and get the food themselves. Go check out some images of them now.
