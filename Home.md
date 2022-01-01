@@ -2,3 +2,6 @@
 
 ### Have you ever seen or heard of a lazy Susan?
 If not, it is recommended you visit the page "What is a lazy Susan?" now.
+
+## Purpose
+After using a lazy Susan for a while, it becomes annoying that you _actually have to turn it by hand!_ (_So_ last millennium)
